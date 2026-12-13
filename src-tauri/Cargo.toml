@@ -1,0 +1,18 @@
+[package]
+name = "inkscribe"
+version = "1.0.0"
+description = "An open-source screenplay editor"
+authors = ["Inkscribe contributors"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tauri = { version = "2", features = ["image-png"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-persisted-scope = "2"
+tauri-plugin-window-state = "2"

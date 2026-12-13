@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "manual-window",
+  "description": "Read-only capability for the Inkscribe user manual window",
+  "windows": ["manual"],
+  "permissions": []
+}
