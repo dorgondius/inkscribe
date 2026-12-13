@@ -136,46 +136,58 @@ CLI platform package), run `npm ci` from the project root to reinstall the
 platform-specific dependencies. Do not reuse `node_modules` copied from another
 operating system or CPU architecture.
 
----
+**────────────────────────────────────────**
 
 ## Keyboard shortcuts
 
-| Action                       | Windows / Linux                    | macOS                              |
-| ---------------------------- | ---------------------------------- | ---------------------------------- |
-| New document                 | `Ctrl+N`                           | `Cmd+N`                            |
-| Save screenplay              | `Ctrl+S`                           | `Cmd+S`                            |
-| Find & Replace                | `Ctrl+F`                           | `Cmd+F`                            |
-| Toggle Focus Mode             | `Alt+Shift+F`                       | `Alt+Shift+F`                      |
-| Show / hide Navigator          | `Alt+Shift+N`                       | `Alt+Shift+N`                      |
-| Open / close Smart Navigator   | `Alt+Shift+S`                       | `Alt+Shift+S`                      |
-| Cycle element type            | `Tab` / `Shift+Tab`                | `Tab` / `Shift+Tab`                |
-| Next element / line break     | `Enter` / `Shift+Enter`            | `Enter` / `Shift+Enter`            |
-| Duplicate element             | `Ctrl+D`                           | `Cmd+D`                            |
-| Toggle dual dialogue          | `Ctrl+Shift+D`                     | `Cmd+Shift+D`                      |
-| Copy selection                | `Ctrl+C`                           | `Cmd+C`                            |
-| Cut selection                 | `Ctrl+X`                           | `Cmd+X`                            |
-| Paste                         | `Ctrl+V`                           | `Cmd+V`                            |
-| Save a copy                   | `Ctrl+Shift+S`                     | `Cmd+Shift+S`                      |
-| Print / PDF                   | `Ctrl+P`                           | `Cmd+P`                            |
-| Export Final Draft            | `Ctrl+Shift+F`                     | `Cmd+Shift+F`                      |
-| Export Fountain               | `Ctrl+Shift+E`                     | `Cmd+Shift+E`                      |
-| Previous / next scene         | `Alt+Shift+↑` / `Alt+Shift+↓`      | `Alt+Shift+↑` / `Alt+Shift+↓`      |
-| Previous / next dialogue cue | `Alt+Shift+←` / `Alt+Shift+→`      | `Alt+Shift+←` / `Alt+Shift+→`      |
+### File and export
 
----
+| Action             | Windows / Linux | macOS |
+| ------------------ | --------------- | ----- |
+| New document       | `Ctrl+N`        | `Cmd+N` |
+| Save screenplay    | `Ctrl+S`        | `Cmd+S` |
+| Save a copy        | `Ctrl+Shift+S`  | `Cmd+Shift+S` |
+| Print / PDF        | `Ctrl+P`        | `Cmd+P` |
+| Export Final Draft | `Ctrl+Shift+F`  | `Cmd+Shift+F` |
+| Export Fountain    | `Ctrl+Shift+E`  | `Cmd+Shift+E` |
 
----
+### Editing
+
+| Action                    | Windows / Linux | macOS |
+| ------------------------- | --------------- | ----- |
+| Find & Replace            | `Ctrl+F`        | `Cmd+F` |
+| Cycle element type        | `Tab` / `Shift+Tab` | `Tab` / `Shift+Tab` |
+| Next element / line break | `Enter` / `Shift+Enter` | `Enter` / `Shift+Enter` |
+| Duplicate element         | `Ctrl+D`        | `Cmd+D` |
+| Toggle dual dialogue      | `Ctrl+Shift+D`  | `Cmd+Shift+D` |
+| Copy selection            | `Ctrl+C`        | `Cmd+C` |
+| Cut selection             | `Ctrl+X`        | `Cmd+X` |
+| Paste                    | `Ctrl+V`        | `Cmd+V` |
+
+### Navigation
+
+| Action                       | Windows / Linux | macOS |
+| ---------------------------- | --------------- | ----- |
+| Toggle Focus Mode            | `Alt+Shift+F` | `Alt+Shift+F` |
+| Show / hide Navigator        | `Alt+Shift+N` | `Alt+Shift+N` |
+| Open / close Smart Navigator | `Alt+Shift+S` | `Alt+Shift+S` |
+| Previous / next scene        | `Alt+Shift+↑` / `Alt+Shift+↓` | `Alt+Shift+↑` / `Alt+Shift+↓` |
+| Previous / next dialogue cue | `Alt+Shift+←` / `Alt+Shift+→` | `Alt+Shift+←` / `Alt+Shift+→` |
+
+**────────────────────────────────────────**
 
 ## Version history
 
-### v1.0 — Public release
+### `v1.0` — Public Release — **LATEST STABLE**
 
 - Added Smart Navigator, Undo and Redo controls, a dedicated Edit Formatting page, and a Settings page.
 - Added a dual-dialogue system and expanded resizing controls throughout the workspace.
 - Fixed Ctrl+A so it no longer selects text across the entire app when focus is outside an editable field.
 - Fixed the Restore Layout button bug.
 
-### v0.7b — Margins and interface refinements
+**• • • • • • • • • • • • • • • • • • • •**
+
+### `v0.7b` — Margins and interface refinements
 
 - Standardized screenplay page margins for new and imported projects across all screenplay element types.
 - Kept page headers and footers in fixed positions.
@@ -183,7 +195,7 @@ operating system or CPU architecture.
 - Reorganized the status bar, moving Hide/Show Navigator to the left and page and scene counts beside zoom.
 - Moved Edit formatting beside the page counter above the script and enlarged the Back to Script button.
 
-### v0.6b — Script editor additions
+### `v0.6b` — Script editor additions
 
 - Expanded screenplay element widths to use the available page area in the editor, print, and PDF output.
 - Automatically fit dialogue text to its wrapped lines so none is clipped.
@@ -191,7 +203,7 @@ operating system or CPU architecture.
 - Pressing Backspace in an empty script element now removes that element.
 - Refined light mode with softer colors and coordinated sage and blue accents.
 
-### v0.5b — Saving, desktop layout, and platform builds
+### `v0.5b` — Saving, desktop layout, and platform builds
 
 - Made automatic backup folders use each project's title and backup files use readable date-and-time names; existing backups are carried over automatically.
 - Improved saving and backups with clearer, more human-readable information.
@@ -201,7 +213,7 @@ operating system or CPU architecture.
 - Improved the interface layout for desktop and laptop screens.
 - Refined script-page zoom so pages scale and remain centered in the editor.
 
-### v0.4b — Home, navigation, and recovery refinements
+### `v0.4b` — Home, navigation, and recovery refinements
 
 - Added a startup home page with recent projects and templates.
 - Added beta support for importing Final Draft-compatible templates.
@@ -211,7 +223,7 @@ operating system or CPU architecture.
 - Hardened backup restore with missing-file detection and recovery guidance.
 - Preserved access to recent files across app restarts and saved recovery backups before discarding unsaved changes.
 
-### v0.3b — Save, recovery, and interface refinements
+### `v0.3b` — Save, recovery, and interface refinements
 
 - Refined project saving with Ctrl+S / Cmd+S and added Ctrl+N / Cmd+N to create a new screenplay.
 - Added configurable backup locations and project backup restore.
@@ -221,7 +233,7 @@ operating system or CPU architecture.
 - Fixed sprint timer controls and related button behavior.
 - Improved script-wide select, copy, cut, and paste to preserve project metadata and layout settings.
 
-### v0.2b — Functions and saving
+### `v0.2b` — Functions and saving
 
 - Added outline markers, beat cards, notes, production tags, and editable title-page details.
 - Resized text and timeline.
@@ -232,7 +244,7 @@ operating system or CPU architecture.
 - Added print layouts for reports and desktop Save As, browser downloads, and Ctrl+S / Cmd+S support.
 - Added the About page and help section / user guide.
 
-### v0.1b — Initial screenplay editor
+### `v0.1b` — Initial screenplay editor
 
 - Established the screenplay-writing workspace and structured screenplay elements.
 - Added screenplay draft and title-page print layouts.
